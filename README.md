@@ -13,9 +13,9 @@
 
 ## 📥 다운로드
 
-**[⬇ 최신 버전 다운로드 (CYNEX-Agent-Studio.exe)](../../releases/latest/download/CYNEX-Agent-Studio.exe)**
+**[⬇ 최신 버전 다운로드 (CYNEX-Agent-Studio.exe)](https://github.com/jjdmylove/cynex-ai-agent-studio/releases/latest/download/CYNEX-Agent-Studio.exe)**
 
-전체 릴리스 목록은 [Releases](../../releases) 페이지에서 확인할 수 있습니다.
+전체 릴리스 목록은 [Releases](https://github.com/jjdmylove/cynex-ai-agent-studio/releases) 페이지에서 확인할 수 있습니다.
 
 ## ✨ 무엇을 할 수 있나요
 
