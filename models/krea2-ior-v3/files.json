@@ -1,0 +1,42 @@
+{
+ "file": "Krea2-SAT-IORv3.safetensors",
+ "size": 13141779152,
+ "sha256": "eedfed7da56c6b6f330a09cbf73f8548e989735e323c7c1ac0a565937b3a8100",
+ "parts": [
+  {
+   "name": "Krea2-SAT-IORv3.safetensors.001",
+   "size": 1900000000,
+   "sha256": "7e78bdae8166f9ba108b9e1a6f8ffd1daba7e9aaa7d38493d1f3e678281039dd"
+  },
+  {
+   "name": "Krea2-SAT-IORv3.safetensors.002",
+   "size": 1900000000,
+   "sha256": "a59cfeda0a062de4d9ef6910d97a562d64a6be5131f19c656f43196919ad5e5a"
+  },
+  {
+   "name": "Krea2-SAT-IORv3.safetensors.003",
+   "size": 1900000000,
+   "sha256": "53a92aab27e417d3df977f7f5f6598a7cd4b53f454b5623f196e04feee94e401"
+  },
+  {
+   "name": "Krea2-SAT-IORv3.safetensors.004",
+   "size": 1900000000,
+   "sha256": "6fd59bdb5849b96a8dd56a2f03158c7e5483f22b1224af127a70e675e7942b45"
+  },
+  {
+   "name": "Krea2-SAT-IORv3.safetensors.005",
+   "size": 1900000000,
+   "sha256": "d9ad396ae5cefe8833ae4888da179e6726070e21c572f26a1bb668a2d58efefc"
+  },
+  {
+   "name": "Krea2-SAT-IORv3.safetensors.006",
+   "size": 1900000000,
+   "sha256": "f415ac60a8a926810b5ea7dffe7b0c8c23e2c3c89ef4adbf2bf62203629f3d55"
+  },
+  {
+   "name": "Krea2-SAT-IORv3.safetensors.007",
+   "size": 1741779152,
+   "sha256": "61cb90b43ed5637d7d84670283c88380fe844849633ea814c30f3406de20541a"
+  }
+ ]
+}

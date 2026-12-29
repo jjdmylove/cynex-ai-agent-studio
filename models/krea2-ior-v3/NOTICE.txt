@@ -1,0 +1,7 @@
+Krea 2 is licensed under the Krea 2 Community License Agreement. For more information, visit https://krea.ai/krea-2-licensing.
+
+Krea2-SAT-IORv3 is a modified version (Derivative Model) of the Krea Model.
+Made by Sateluco: https://civitai.com/models/2838779 (version 3317204)
+It is not an official Krea product and is not endorsed by Krea.
+
+CYNEX distributes the file of the maker without any change to its content. It is only split into seven parts.

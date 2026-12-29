@@ -1,0 +1,31 @@
+Krea Acceptable Use Policy
+https://www.krea.ai/acceptable-use-policy
+
+Krea is committed to the safe and responsible use of its AI models and platform. This Acceptable Use Policy applies to all use of Krea model weights obtained through download, including any Derivatives and any Outputs generated from such weights. Use of Krea models through the hosted platform or API is governed by the Krea Terms of Use. By using or accessing any Krea model weights, you agree to this Acceptable Use Policy.
+
+
+Prohibited Uses:
+
+You shall not use or allow others to use any Krea Model, any Derivative, or any Output for any of the following purposes:
+
+Generation, distribution, or facilitation of child sexual abuse material (CSAM) or any content depicting the sexual exploitation of minors;
+
+Generation, distribution, or facilitation of non-consensual intimate imagery (NCII), including deepfakes or synthetic media depicting real individuals in intimate or sexual contexts without their consent;
+
+Unlawful impersonation, or election interference, including the creation of synthetic media or deepfakes intended to deceive others about a real person's words or actions, to mislead the public, or to undermine election integrity;
+
+Violation of any third-party rights, including intellectual property rights, rights of publicity, personality rights, or digital replica rights;
+
+Military applications, including weapons development, military surveillance, targeting systems, or autonomous weapons systems;
+
+Mass surveillance, including tracking, monitoring, or profiling individuals without their knowledge or consent;
+
+Fraudulent, defamatory, harassing, abusive, threatening, discriminatory, or otherwise tortious activity, or generation of content that incites violence, is unlawful, obscene, or otherwise objectionable under applicable law;
+
+Circumventing or removing any safety measures, usage restrictions, content filters, content provenance, or watermarking mechanisms implemented by Krea or any deployer;
+
+Generating or distributing spam, fake reviews, or other false online engagement, or representing that Outputs are human-created in a manner intended to deceive; and
+
+Any use that violates applicable law, including privacy and data protection laws governing the processing of personal data, biometric information, or AI-generated content.
+
+To report violations of the Acceptable Use Policy or unlicensed uses of any Krea model contact: safety@krea.ai.
